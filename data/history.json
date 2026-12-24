@@ -30,9 +30,9 @@
     "forks": 30965
   },
   "microsoft/TypeScript": {
-    "radar_score": 99.29,
-    "stars": 110184,
-    "forks": 13719
+    "radar_score": 99.5,
+    "stars": 112150,
+    "forks": 13942
   },
   "llvm/llvm-project": {
     "radar_score": 97.76,
@@ -106,8 +106,8 @@
   },
   "microsoft/vscode": {
     "radar_score": 100.0,
-    "stars": 194256,
-    "forks": 45463
+    "stars": 194589,
+    "forks": 43475
   },
   "oven-sh/bun": {
     "radar_score": 98.78,
@@ -183,5 +183,10 @@
     "radar_score": 97.23,
     "stars": 175521,
     "forks": 78588
+  },
+  "denoland/deno": {
+    "radar_score": 98.11,
+    "stars": 109072,
+    "forks": 6647
   }
 }
