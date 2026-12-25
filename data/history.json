@@ -1,8 +1,8 @@
 {
   "NousResearch/hermes-agent": {
     "radar_score": 100.0,
-    "stars": 258994,
-    "forks": 56936
+    "stars": 276097,
+    "forks": 63333
   },
   "openclaw/openclaw": {
     "radar_score": 99.81,
@@ -115,14 +115,14 @@
     "forks": 5057
   },
   "golang/go": {
-    "radar_score": 99.99,
-    "stars": 139522,
-    "forks": 21950
+    "radar_score": 100.0,
+    "stars": 138536,
+    "forks": 19602
   },
   "godotengine/godot": {
     "radar_score": 100.0,
-    "stars": 119026,
-    "forks": 27197
+    "stars": 122773,
+    "forks": 28105
   },
   "langgenius/dify": {
     "radar_score": 98.27,
